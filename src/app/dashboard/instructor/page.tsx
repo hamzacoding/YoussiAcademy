@@ -253,7 +253,7 @@ export default async function InstructorDashboardPage() {
         </div>
 
         {/* Quick Links */}
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-4 gap-6">
           <Link href="/dashboard/instructor/students" className="card-elegant hover:border-primary-400 transition-all text-center">
             <h3 className="font-semibold mb-2">Étudiants</h3>
             <p className="text-sm text-pearl-600">Voir tous vos étudiants</p>
@@ -261,6 +261,10 @@ export default async function InstructorDashboardPage() {
           <Link href="/dashboard/instructor/payouts" className="card-elegant hover:border-primary-400 transition-all text-center">
             <h3 className="font-semibold mb-2">Retraits</h3>
             <p className="text-sm text-pearl-600">Gérer vos retraits</p>
+          </Link>
+          <Link href="/dashboard/messages" className="card-elegant hover:border-primary-400 transition-all text-center">
+            <h3 className="font-semibold mb-2">Messages</h3>
+            <p className="text-sm text-pearl-600">Messagerie</p>
           </Link>
           <Link href="/dashboard/instructor/reviews" className="card-elegant hover:border-primary-400 transition-all text-center">
             <h3 className="font-semibold mb-2">Avis</h3>

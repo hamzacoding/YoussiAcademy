@@ -48,13 +48,18 @@ export default async function StudentDashboardPage() {
   return (
     <div className="min-h-screen bg-gray-50 py-8">
       <div className="container mx-auto px-4">
-        <div className="mb-8">
-          <h1 className="text-3xl font-serif font-bold text-pearl-900 mb-2">
-            Espace Étudiant
-          </h1>
-          <p className="text-pearl-600">
-            Bienvenue dans votre espace d'apprentissage
-          </p>
+        <div className="mb-8 flex justify-between items-center">
+          <div>
+            <h1 className="text-3xl font-serif font-bold text-pearl-900 mb-2">
+              Espace Étudiant
+            </h1>
+            <p className="text-pearl-600">
+              Bienvenue dans votre espace d'apprentissage
+            </p>
+          </div>
+          <Link href="/dashboard/messages" className="btn-secondary">
+            📩 Messages
+          </Link>
         </div>
 
         {/* Stats Cards */}

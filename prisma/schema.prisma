@@ -54,6 +54,10 @@ model User {
   coursesCreated Course[]  @relation("CourseInstructor")
   payouts       Payout[]
 
+  // Messages
+  messagesSent     Message[] @relation("MessagesSent")
+  messagesReceived Message[] @relation("MessagesReceived")
+
   @@map("users")
 }
 
@@ -169,6 +173,7 @@ model Course {
   // Relations
   enrollments Enrollment[]
   reviews     Review[]
+  messages    Message[]
 
   @@index([instructorId])
   @@index([category])
@@ -393,4 +398,36 @@ model Payout {
   @@index([instructorId])
   @@index([status])
   @@map("payouts")
+}
+
+// ============================================
+// MESSAGING SYSTEM
+// ============================================
+
+model Message {
+  id              String   @id @default(cuid())
+
+  senderId        String
+  sender          User     @relation("MessagesSent", fields: [senderId], references: [id], onDelete: Cascade)
+
+  recipientId     String
+  recipient       User     @relation("MessagesReceived", fields: [recipientId], references: [id], onDelete: Cascade)
+
+  courseId        String?
+  course          Course?  @relation(fields: [courseId], references: [id], onDelete: SetNull)
+
+  subject         String
+  content         String   @db.Text
+
+  isRead          Boolean  @default(false)
+  readAt          DateTime?
+
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@index([senderId])
+  @@index([recipientId])
+  @@index([courseId])
+  @@index([isRead])
+  @@map("messages")
 }

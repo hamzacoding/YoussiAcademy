@@ -1,8 +1,30 @@
 # Changelog - Aesthetic Academy LMS
 
-## [0.4.0] - 2025 - Payout System
+## [0.4.0] - 2025 - Payout & Messaging Systems
 
 ### ✨ Nouvelles Fonctionnalités
+
+#### 💬 Système de Messagerie
+- **Messagerie complète** :
+  - Communication entre étudiants et formateurs
+  - Association optionnelle à une formation
+  - Système de lecture/non-lu avec timestamps
+  - Interface inbox avec filtres (Tous, Reçus, Envoyés)
+  - Compositeur de messages intégré
+- **API de messagerie** :
+  - `POST /api/messages` : Envoi de messages
+  - `GET /api/messages` : Récupération des messages (filtrables)
+  - `PATCH /api/messages/[id]` : Marquage comme lu
+  - `DELETE /api/messages/[id]` : Suppression de messages
+- **Fonctionnalités** :
+  - Recherche de destinataires par email
+  - Sélection de formation associée
+  - Indicateurs visuels pour messages non lus
+  - Réponse rapide aux messages
+  - Suppression de messages
+- **Intégration** :
+  - Lien Messages dans les dashboards étudiant et formateur
+  - Badge de notification pour messages non lus
 
 #### 💰 Système de Retrait (Payout)
 - **Page formateur de demande de retrait** :
@@ -243,8 +265,8 @@
 - [x] Dashboard formateur avec analytics ✅
 - [x] Gestion des revenus (calcul automatique) ✅
 - [x] Demande de payout (retrait des gains) ✅
+- [x] Messagerie avec étudiants ✅
 - [ ] Upload de vidéos vers Mux
-- [ ] Messagerie avec étudiants
 
 ### Phase 4 - Fonctionnalités Avancées
 - [ ] Système de quiz
@@ -269,9 +291,9 @@
 
 ## 📊 Statistiques du Projet
 
-**Total de commits** : 7+
-**Fichiers créés** : 65+
-**Lignes de code** : ~8500+
+**Total de commits** : 8+
+**Fichiers créés** : 70+
+**Lignes de code** : ~9500+
 **Technologies utilisées** : 15+
 
 **Modules implémentés** :
@@ -286,6 +308,7 @@
 - ✅ Validation admin des cours
 - ✅ Course Player avec suivi de progression
 - ✅ Système de retrait pour formateurs (Payout)
+- ✅ Système de messagerie (étudiants ↔ formateurs)
 
 ---
 
