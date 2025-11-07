@@ -1,0 +1,180 @@
+# Changelog - Aesthetic Academy LMS
+
+## [0.2.0] - 2025 - Student Learning Experience
+
+### ✨ Nouvelles Fonctionnalités
+
+#### 💳 Paiements Stripe
+- **Checkout Stripe** : Création de sessions de paiement sécurisées
+- **Webhooks** : Gestion automatique des événements Stripe
+  - `checkout.session.completed` → Création automatique de l'inscription
+  - `checkout.session.expired` → Marquage du paiement comme échoué
+  - `payment_intent.payment_failed` → Gestion des échecs de paiement
+- **Suivi des paiements** : Enregistrement de tous les paiements avec statut
+- **Cours gratuits** : Inscription directe sans paiement
+
+#### 📚 Pages de Cours
+- **Page de détail** : Affichage complet du cours
+  - Aperçu du curriculum (modules et leçons)
+  - Informations du formateur
+  - Avis des étudiants
+  - Bouton d'inscription intelligent (gratuit/payant)
+  - Statistiques (nombre d'étudiants, durée totale)
+- **Catalogue avec filtres fonctionnels**
+  - Filtrage par catégorie (Maquillage, Coiffure, etc.)
+  - Filtrage par niveau (Débutant, Intermédiaire, Avancé)
+  - Filtrage par prix (Gratuit/Payant)
+  - Affichage des cours depuis la base de données
+- **Page de succès** : Confirmation après paiement avec accès direct au cours
+
+#### 🎓 Lecteur de Cours (Course Player)
+- **Interface immersive** : Lecteur vidéo plein écran
+- **Types de contenu** :
+  - Vidéos (avec protection anti-téléchargement)
+  - Texte (formatté avec Markdown)
+  - PDF (affichage intégré)
+- **Navigation** :
+  - Sidebar avec liste complète du curriculum
+  - Indicateurs de progression par leçon
+  - Passage automatique à la leçon suivante
+- **Protection du contenu** :
+  - `controlsList="nodownload"` sur les vidéos
+  - Désactivation du clic droit (`onContextMenu`)
+- **Barre de progression** : Affichage en temps réel du pourcentage complété
+
+#### 📊 Suivi de Progression
+- **API de progression** : `/api/progress`
+  - Enregistrement de la complétion des leçons
+  - Calcul automatique du pourcentage de progression
+  - Marquage automatique du cours comme terminé à 100%
+- **Persistance** : Sauvegarde de la progression dans la base de données
+- **Statistiques** : Calcul des heures d'apprentissage
+
+#### 👨‍🎓 Dashboard Étudiant Amélioré
+- **Données réelles** : Affichage des inscriptions depuis la base de données
+- **Statistiques** :
+  - Nombre de formations suivies
+  - Formations terminées
+  - Heures d'apprentissage totales
+  - Certificats obtenus
+- **Liste des cours** :
+  - Aperçu avec miniature
+  - Barre de progression individuelle
+  - Bouton "Continuer" ou "Commencer"
+  - Statut de complétion
+
+### 🛠️ Améliorations Techniques
+- Prisma queries optimisées avec `include` et `select`
+- Gestion des erreurs robuste dans les API routes
+- Validation des données côté serveur
+- Support des cours sans miniature (fallback élégant)
+
+### 🎨 Améliorations UI/UX
+- Cartes de cours élégantes avec hover effects
+- Badges pour catégories, niveaux, et prix
+- Indicateurs visuels de progression (barres, checkmarks)
+- Animations smooth (transitions CSS)
+- Design cohérent avec la palette Aesthetic Academy
+
+## [0.1.0] - 2025 - Infrastructure MVP
+
+### 🏗️ Infrastructure de Base
+- ✅ Next.js 14 avec App Router et TypeScript
+- ✅ PostgreSQL avec Prisma ORM
+- ✅ Tailwind CSS avec design system élégant
+- ✅ Schéma de base de données complet (11 tables)
+
+### 🔐 Authentification
+- ✅ NextAuth.js avec Email/Password
+- ✅ OAuth (Google, Facebook)
+- ✅ Système multi-rôles (Student, Instructor, Admin)
+- ✅ Routes protégées avec middleware
+
+### 🌍 Internationalisation
+- ✅ Support 4 langues (FR, EN, AR, RU)
+- ✅ Support RTL pour l'arabe
+- ✅ Sélecteur de langue
+- ✅ Fichiers de traduction complets
+
+### 🔌 API Backend
+- ✅ CRUD Cours (`/api/courses`)
+- ✅ Gestion des modules (`/api/courses/[id]/modules`)
+- ✅ Gestion des leçons (`/api/modules/[id]/lessons`)
+- ✅ Inscriptions (`/api/enrollments`)
+- ✅ Progression (`/api/progress`)
+- ✅ Checkout Stripe (`/api/checkout`)
+- ✅ Webhooks Stripe (`/api/webhooks/stripe`)
+
+### 📄 Pages Principales
+- ✅ Page d'accueil
+- ✅ Authentification (Signin/Register)
+- ✅ Dashboards (Student, Instructor, Admin)
+- ✅ Création de cours (Instructeur)
+- ✅ Catalogue de cours
+- ✅ Détail de cours
+- ✅ Lecteur de cours
+
+### 📖 Documentation
+- ✅ README.md complet
+- ✅ SETUP.md avec guide d'installation
+- ✅ CHANGELOG.md
+
+---
+
+## 🚀 Prochaines Étapes (Backlog)
+
+### Phase 2 - Localisation Algérie
+- [ ] API ChargP (paiements DZD)
+- [ ] Paiement manuel CCP/Bancaire
+- [ ] Upload de preuve de paiement
+- [ ] Validation admin des paiements manuels
+- [ ] Détection géographique par IP
+- [ ] Conversion de devises en temps réel
+
+### Phase 3 - Gestion Formateur Avancée
+- [ ] Page d'édition de cours (ajout modules/leçons)
+- [ ] Upload de vidéos vers Mux
+- [ ] Gestion des revenus
+- [ ] Analytics formateur
+- [ ] Messagerie avec étudiants
+
+### Phase 4 - Fonctionnalités Avancées
+- [ ] Système de quiz
+- [ ] Certificats PDF générés automatiquement
+- [ ] Watermarking vidéo dynamique
+- [ ] DRM vidéo (Mux)
+- [ ] Système d'avis et notes
+- [ ] Recherche full-text
+- [ ] Notifications email
+- [ ] Dashboard analytics avancé
+
+### Phase 5 - Production
+- [ ] Tests end-to-end (Playwright/Cypress)
+- [ ] Optimisation des performances
+- [ ] SEO (meta tags, sitemap, robots.txt)
+- [ ] CDN pour assets statiques
+- [ ] Monitoring (Sentry, LogRocket)
+- [ ] Backup automatique base de données
+- [ ] CI/CD (GitHub Actions)
+
+---
+
+## 📊 Statistiques du Projet
+
+**Total de commits** : 3
+**Fichiers créés** : 50+
+**Lignes de code** : ~5000+
+**Technologies utilisées** : 15+
+
+**Modules implémentés** :
+- ✅ Authentification
+- ✅ Gestion de cours
+- ✅ Paiements
+- ✅ Progression
+- ✅ Dashboards
+- ✅ Internationalisation
+- ✅ Design System
+
+---
+
+**Développé avec 💎 pour l'excellence en esthétique**
