@@ -1,5 +1,71 @@
 # Changelog - Aesthetic Academy LMS
 
+## [0.3.0] - 2025 - Instructor & Admin Management
+
+### ✨ Nouvelles Fonctionnalités
+
+#### 👨‍🏫 Dashboard Formateur Complet
+- **Statistiques réelles** :
+  - Total des étudiants (cumul sur tous les cours)
+  - Revenu total (paiements complétés uniquement)
+  - Formations actives (publiées)
+  - Note moyenne (calculée depuis tous les avis)
+- **Liste des cours créés** :
+  - Affichage de tous les cours (brouillon, en révision, publié, archivé)
+  - Badges de statut avec codes couleur
+  - Statistiques par cours (étudiants, avis, note)
+  - Actions rapides (Modifier, Voir la page, Soumettre)
+- **Calcul automatique** :
+  - Revenus basés sur les paiements Stripe complétés
+  - Agrégation des notes de tous les cours
+
+#### ✏️ Éditeur de Cours (Course Editor)
+- **Interface WYSIWYG complète** pour éditer les cours
+- **Gestion des modules** :
+  - Ajouter un module avec titre et description
+  - Modules extensibles/repliables
+  - Réorganisation par ordre
+- **Gestion des leçons** :
+  - 4 types de leçons : VIDEO, TEXT, PDF, QUIZ
+  - **Vidéo** : URL + durée en secondes
+  - **Texte** : Contenu riche (textarea multilignes)
+  - **PDF** : URL du document
+  - **Quiz** : Structure prête (à implémenter)
+- **Options des leçons** :
+  - Aperçu gratuit (accessible sans inscription)
+  - Description optionnelle
+  - Ordre automatique
+- **Workflow de publication** :
+  - Bouton "Soumettre pour révision" (Draft → Pending Review)
+  - Validation admin requise avant publication
+
+#### 🛡️ Panneau Admin de Validation
+- **Dashboard de validation** :
+  - File d'attente des cours en PENDING_REVIEW
+  - Affichage détaillé avec infos formateur
+  - Statistiques globales (en attente, total, publiés, brouillons)
+- **Actions de validation** :
+  - **Approuver** : Passe le statut à PUBLISHED + timestamp publishedAt
+  - **Rejeter** : Repasse à DRAFT avec raison (à envoyer au formateur)
+- **Vue d'ensemble** :
+  - Tableau de tous les cours (tous statuts)
+  - Filtres et tri
+  - Indicateurs visuels de statut
+
+### 🛠️ Améliorations Techniques
+- Queries Prisma optimisées avec agrégations
+- Calcul de revenus à partir des paiements complétés
+- Système de statuts de cours (DRAFT → PENDING_REVIEW → PUBLISHED)
+- Gestion des autorisations (seul le formateur propriétaire peut éditer)
+- Validation côté serveur pour toutes les actions admin
+
+### 🎨 Améliorations UI/UX
+- Badges de statut avec codes couleur
+- Alertes visuelles pour cours en attente
+- Formulaires intuitifs avec validation
+- Confirmations avant actions critiques
+- Messages d'état (chargement, succès, erreur)
+
 ## [0.2.0] - 2025 - Student Learning Experience
 
 ### ✨ Nouvelles Fonctionnalités
@@ -132,11 +198,12 @@
 - [ ] Conversion de devises en temps réel
 
 ### Phase 3 - Gestion Formateur Avancée
-- [ ] Page d'édition de cours (ajout modules/leçons)
+- [x] Page d'édition de cours (ajout modules/leçons) ✅
+- [x] Dashboard formateur avec analytics ✅
+- [x] Gestion des revenus (calcul automatique) ✅
 - [ ] Upload de vidéos vers Mux
-- [ ] Gestion des revenus
-- [ ] Analytics formateur
 - [ ] Messagerie avec étudiants
+- [ ] Demande de payout (retrait des gains)
 
 ### Phase 4 - Fonctionnalités Avancées
 - [ ] Système de quiz
@@ -161,19 +228,22 @@
 
 ## 📊 Statistiques du Projet
 
-**Total de commits** : 3
-**Fichiers créés** : 50+
-**Lignes de code** : ~5000+
+**Total de commits** : 6
+**Fichiers créés** : 60+
+**Lignes de code** : ~7500+
 **Technologies utilisées** : 15+
 
 **Modules implémentés** :
-- ✅ Authentification
-- ✅ Gestion de cours
-- ✅ Paiements
-- ✅ Progression
-- ✅ Dashboards
-- ✅ Internationalisation
-- ✅ Design System
+- ✅ Authentification (Email, Google, Facebook)
+- ✅ Gestion de cours (CRUD complet)
+- ✅ Paiements (Stripe checkout + webhooks)
+- ✅ Progression des étudiants
+- ✅ Dashboards (Étudiant, Formateur, Admin)
+- ✅ Internationalisation (FR/EN/AR/RU)
+- ✅ Design System élégant
+- ✅ Éditeur de cours (modules + leçons)
+- ✅ Validation admin des cours
+- ✅ Course Player avec suivi de progression
 
 ---
 
