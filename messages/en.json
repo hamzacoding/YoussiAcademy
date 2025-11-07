@@ -1,0 +1,159 @@
+{
+  "common": {
+    "appName": "Aesthetic Academy",
+    "tagline": "Excellence in Aesthetics",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close"
+  },
+  "nav": {
+    "home": "Home",
+    "courses": "Courses",
+    "categories": "Categories",
+    "instructors": "Instructors",
+    "about": "About",
+    "contact": "Contact",
+    "signin": "Sign In",
+    "signup": "Sign Up",
+    "dashboard": "Dashboard",
+    "myLearning": "My Learning",
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+  "auth": {
+    "signin": "Sign In",
+    "signup": "Sign Up",
+    "signout": "Sign Out",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "name": "Full Name",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "continueWith": "Or continue with",
+    "registerAsInstructor": "I also want to become an instructor"
+  },
+  "home": {
+    "hero": {
+      "title": "Aesthetic Academy",
+      "subtitle": "Your online learning platform dedicated to excellence in aesthetics",
+      "specialties": "Makeup • Hair • Nails • Lash Extensions • Skincare",
+      "ctaExplore": "Explore Courses",
+      "ctaInstructor": "Become an Instructor"
+    },
+    "features": {
+      "certified": {
+        "title": "Certified Courses",
+        "description": "Learn from recognized professionals and obtain industry-recognized certifications."
+      },
+      "video": {
+        "title": "HD Video Content",
+        "description": "High-definition video tutorials with anti-piracy protection for a premium experience."
+      },
+      "accessible": {
+        "title": "Accessible Everywhere",
+        "description": "Multilingual with payment methods adapted to your country."
+      }
+    }
+  },
+  "courses": {
+    "allCourses": "All Courses",
+    "myCourses": "My Courses",
+    "enrolled": "Enrolled",
+    "notEnrolled": "Not Enrolled",
+    "free": "Free",
+    "price": "Price",
+    "instructor": "Instructor",
+    "duration": "Duration",
+    "level": "Level",
+    "category": "Category",
+    "rating": "Rating",
+    "students": "Students",
+    "lessons": "Lessons",
+    "modules": "Modules",
+    "enroll": "Enroll",
+    "startLearning": "Start Learning",
+    "continueLearning": "Continue Learning",
+    "completed": "Completed",
+    "inProgress": "In Progress",
+    "notStarted": "Not Started"
+  },
+  "categories": {
+    "MAKEUP": "Makeup",
+    "HAIR": "Hair",
+    "NAILS": "Nails",
+    "LASHES": "Lash Extensions",
+    "SKINCARE": "Skincare",
+    "TATTOO": "Permanent Makeup",
+    "OTHER": "Other"
+  },
+  "levels": {
+    "BEGINNER": "Beginner",
+    "INTERMEDIATE": "Intermediate",
+    "ADVANCED": "Advanced",
+    "ALL_LEVELS": "All Levels"
+  },
+  "dashboard": {
+    "welcome": "Welcome",
+    "student": "Student Space",
+    "instructor": "Instructor Space",
+    "admin": "Administration",
+    "switchTo": "Switch to",
+    "stats": {
+      "enrolledCourses": "Enrolled Courses",
+      "completedCourses": "Completed Courses",
+      "hoursLearned": "Hours Learned",
+      "certificates": "Certificates"
+    }
+  },
+  "instructor": {
+    "dashboard": "Instructor Dashboard",
+    "createCourse": "Create Course",
+    "myCourses": "My Courses",
+    "students": "Students",
+    "earnings": "Earnings",
+    "stats": {
+      "totalStudents": "Total Students",
+      "totalRevenue": "Total Revenue",
+      "activeCourses": "Active Courses",
+      "averageRating": "Average Rating"
+    }
+  },
+  "admin": {
+    "dashboard": "Admin Panel",
+    "users": "Users",
+    "courses": "Courses",
+    "payments": "Payments",
+    "validateCourses": "Validate Courses",
+    "validatePayments": "Validate Payments",
+    "stats": {
+      "totalUsers": "Total Users",
+      "totalCourses": "Total Courses",
+      "totalRevenue": "Total Revenue",
+      "pendingValidation": "Pending Validation"
+    }
+  },
+  "payment": {
+    "checkout": "Checkout",
+    "method": "Payment Method",
+    "card": "Credit Card",
+    "manual": "Bank Transfer",
+    "uploadProof": "Upload Payment Proof",
+    "pending": "Pending Validation",
+    "completed": "Payment Validated",
+    "failed": "Payment Failed"
+  }
+}

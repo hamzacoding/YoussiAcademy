@@ -1,0 +1,159 @@
+{
+  "common": {
+    "appName": "Aesthetic Academy",
+    "tagline": "Excellence en Esthétique",
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "success": "Succès",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "view": "Voir",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "close": "Fermer"
+  },
+  "nav": {
+    "home": "Accueil",
+    "courses": "Formations",
+    "categories": "Catégories",
+    "instructors": "Formateurs",
+    "about": "À propos",
+    "contact": "Contact",
+    "signin": "Connexion",
+    "signup": "Inscription",
+    "dashboard": "Tableau de bord",
+    "myLearning": "Mes formations",
+    "profile": "Profil",
+    "settings": "Paramètres",
+    "logout": "Déconnexion"
+  },
+  "auth": {
+    "signin": "Se connecter",
+    "signup": "S'inscrire",
+    "signout": "Déconnexion",
+    "email": "Email",
+    "password": "Mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "name": "Nom complet",
+    "forgotPassword": "Mot de passe oublié ?",
+    "noAccount": "Pas encore de compte ?",
+    "hasAccount": "Vous avez déjà un compte ?",
+    "continueWith": "Ou continuer avec",
+    "registerAsInstructor": "Je souhaite également devenir formateur"
+  },
+  "home": {
+    "hero": {
+      "title": "Aesthetic Academy",
+      "subtitle": "Votre plateforme de formation en ligne dédiée à l'excellence en esthétique",
+      "specialties": "Maquillage • Coiffure • Onglerie • Extensions de Cils • Soins du Visage",
+      "ctaExplore": "Explorer les Formations",
+      "ctaInstructor": "Devenir Formateur"
+    },
+    "features": {
+      "certified": {
+        "title": "Formations Certifiantes",
+        "description": "Apprenez auprès de professionnels reconnus et obtenez des certifications reconnues dans le domaine."
+      },
+      "video": {
+        "title": "Contenu Vidéo HD",
+        "description": "Des tutoriels vidéo en haute définition avec protection anti-piratage pour une expérience premium."
+      },
+      "accessible": {
+        "title": "Accessible Partout",
+        "description": "Multilingue avec des méthodes de paiement adaptées à votre pays."
+      }
+    }
+  },
+  "courses": {
+    "allCourses": "Toutes les formations",
+    "myCourses": "Mes formations",
+    "enrolled": "Inscrit",
+    "notEnrolled": "Non inscrit",
+    "free": "Gratuit",
+    "price": "Prix",
+    "instructor": "Formateur",
+    "duration": "Durée",
+    "level": "Niveau",
+    "category": "Catégorie",
+    "rating": "Note",
+    "students": "Étudiants",
+    "lessons": "Leçons",
+    "modules": "Modules",
+    "enroll": "S'inscrire",
+    "startLearning": "Commencer l'apprentissage",
+    "continueLearning": "Continuer l'apprentissage",
+    "completed": "Terminé",
+    "inProgress": "En cours",
+    "notStarted": "Non commencé"
+  },
+  "categories": {
+    "MAKEUP": "Maquillage",
+    "HAIR": "Coiffure",
+    "NAILS": "Onglerie",
+    "LASHES": "Extensions de Cils",
+    "SKINCARE": "Soins du Visage",
+    "TATTOO": "Maquillage Permanent",
+    "OTHER": "Autre"
+  },
+  "levels": {
+    "BEGINNER": "Débutant",
+    "INTERMEDIATE": "Intermédiaire",
+    "ADVANCED": "Avancé",
+    "ALL_LEVELS": "Tous niveaux"
+  },
+  "dashboard": {
+    "welcome": "Bienvenue",
+    "student": "Espace Étudiant",
+    "instructor": "Espace Formateur",
+    "admin": "Administration",
+    "switchTo": "Passer à",
+    "stats": {
+      "enrolledCourses": "Formations suivies",
+      "completedCourses": "Formations terminées",
+      "hoursLearned": "Heures d'apprentissage",
+      "certificates": "Certificats"
+    }
+  },
+  "instructor": {
+    "dashboard": "Tableau de bord formateur",
+    "createCourse": "Créer une formation",
+    "myCourses": "Mes formations",
+    "students": "Étudiants",
+    "earnings": "Revenus",
+    "stats": {
+      "totalStudents": "Total étudiants",
+      "totalRevenue": "Revenu total",
+      "activeCourses": "Formations actives",
+      "averageRating": "Note moyenne"
+    }
+  },
+  "admin": {
+    "dashboard": "Panneau d'administration",
+    "users": "Utilisateurs",
+    "courses": "Formations",
+    "payments": "Paiements",
+    "validateCourses": "Valider les formations",
+    "validatePayments": "Valider les paiements",
+    "stats": {
+      "totalUsers": "Total utilisateurs",
+      "totalCourses": "Total formations",
+      "totalRevenue": "Revenu total",
+      "pendingValidation": "En attente de validation"
+    }
+  },
+  "payment": {
+    "checkout": "Passer au paiement",
+    "method": "Méthode de paiement",
+    "card": "Carte bancaire",
+    "manual": "Virement bancaire",
+    "uploadProof": "Téléverser la preuve de paiement",
+    "pending": "En attente de validation",
+    "completed": "Paiement validé",
+    "failed": "Paiement échoué"
+  }
+}

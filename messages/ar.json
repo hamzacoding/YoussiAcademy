@@ -1,0 +1,159 @@
+{
+  "common": {
+    "appName": "أكاديمية التجميل",
+    "tagline": "التميز في التجميل",
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ",
+    "success": "نجح",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "view": "عرض",
+    "search": "بحث",
+    "filter": "تصفية",
+    "sort": "ترتيب",
+    "next": "التالي",
+    "previous": "السابق",
+    "close": "إغلاق"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "courses": "الدورات",
+    "categories": "الفئات",
+    "instructors": "المدربون",
+    "about": "حول",
+    "contact": "اتصل",
+    "signin": "تسجيل الدخول",
+    "signup": "التسجيل",
+    "dashboard": "لوحة التحكم",
+    "myLearning": "دوراتي",
+    "profile": "الملف الشخصي",
+    "settings": "الإعدادات",
+    "logout": "تسجيل الخروج"
+  },
+  "auth": {
+    "signin": "تسجيل الدخول",
+    "signup": "التسجيل",
+    "signout": "تسجيل الخروج",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "name": "الاسم الكامل",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "noAccount": "ليس لديك حساب؟",
+    "hasAccount": "هل لديك حساب بالفعل؟",
+    "continueWith": "أو المتابعة باستخدام",
+    "registerAsInstructor": "أريد أيضًا أن أصبح مدربًا"
+  },
+  "home": {
+    "hero": {
+      "title": "أكاديمية التجميل",
+      "subtitle": "منصتك للتعلم عبر الإنترنت المخصصة للتميز في التجميل",
+      "specialties": "المكياج • الشعر • الأظافر • رموش العيون • العناية بالبشرة",
+      "ctaExplore": "استكشف الدورات",
+      "ctaInstructor": "كن مدربًا"
+    },
+    "features": {
+      "certified": {
+        "title": "دورات معتمدة",
+        "description": "تعلم من محترفين معترف بهم واحصل على شهادات معترف بها في الصناعة."
+      },
+      "video": {
+        "title": "محتوى فيديو عالي الدقة",
+        "description": "دروس فيديو عالية الدقة مع حماية ضد القرصنة لتجربة مميزة."
+      },
+      "accessible": {
+        "title": "متاح في كل مكان",
+        "description": "متعدد اللغات مع طرق دفع مكيفة لبلدك."
+      }
+    }
+  },
+  "courses": {
+    "allCourses": "جميع الدورات",
+    "myCourses": "دوراتي",
+    "enrolled": "مسجل",
+    "notEnrolled": "غير مسجل",
+    "free": "مجاني",
+    "price": "السعر",
+    "instructor": "المدرب",
+    "duration": "المدة",
+    "level": "المستوى",
+    "category": "الفئة",
+    "rating": "التقييم",
+    "students": "الطلاب",
+    "lessons": "الدروس",
+    "modules": "الوحدات",
+    "enroll": "التسجيل",
+    "startLearning": "ابدأ التعلم",
+    "continueLearning": "متابعة التعلم",
+    "completed": "مكتمل",
+    "inProgress": "قيد التقدم",
+    "notStarted": "لم يبدأ"
+  },
+  "categories": {
+    "MAKEUP": "المكياج",
+    "HAIR": "الشعر",
+    "NAILS": "الأظافر",
+    "LASHES": "رموش العيون",
+    "SKINCARE": "العناية بالبشرة",
+    "TATTOO": "المكياج الدائم",
+    "OTHER": "أخرى"
+  },
+  "levels": {
+    "BEGINNER": "مبتدئ",
+    "INTERMEDIATE": "متوسط",
+    "ADVANCED": "متقدم",
+    "ALL_LEVELS": "جميع المستويات"
+  },
+  "dashboard": {
+    "welcome": "مرحبا",
+    "student": "مساحة الطالب",
+    "instructor": "مساحة المدرب",
+    "admin": "الإدارة",
+    "switchTo": "التبديل إلى",
+    "stats": {
+      "enrolledCourses": "الدورات المسجلة",
+      "completedCourses": "الدورات المكتملة",
+      "hoursLearned": "ساعات التعلم",
+      "certificates": "الشهادات"
+    }
+  },
+  "instructor": {
+    "dashboard": "لوحة تحكم المدرب",
+    "createCourse": "إنشاء دورة",
+    "myCourses": "دوراتي",
+    "students": "الطلاب",
+    "earnings": "الأرباح",
+    "stats": {
+      "totalStudents": "إجمالي الطلاب",
+      "totalRevenue": "إجمالي الإيرادات",
+      "activeCourses": "الدورات النشطة",
+      "averageRating": "متوسط التقييم"
+    }
+  },
+  "admin": {
+    "dashboard": "لوحة الإدارة",
+    "users": "المستخدمون",
+    "courses": "الدورات",
+    "payments": "المدفوعات",
+    "validateCourses": "التحقق من الدورات",
+    "validatePayments": "التحقق من المدفوعات",
+    "stats": {
+      "totalUsers": "إجمالي المستخدمين",
+      "totalCourses": "إجمالي الدورات",
+      "totalRevenue": "إجمالي الإيرادات",
+      "pendingValidation": "في انتظار التحقق"
+    }
+  },
+  "payment": {
+    "checkout": "الدفع",
+    "method": "طريقة الدفع",
+    "card": "بطاقة ائتمان",
+    "manual": "تحويل بنكي",
+    "uploadProof": "تحميل إثبات الدفع",
+    "pending": "في انتظار التحقق",
+    "completed": "تم التحقق من الدفع",
+    "failed": "فشل الدفع"
+  }
+}

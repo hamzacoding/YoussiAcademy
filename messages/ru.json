@@ -1,0 +1,159 @@
+{
+  "common": {
+    "appName": "Aesthetic Academy",
+    "tagline": "Совершенство в эстетике",
+    "loading": "Загрузка...",
+    "error": "Произошла ошибка",
+    "success": "Успех",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "delete": "Удалить",
+    "edit": "Редактировать",
+    "view": "Просмотр",
+    "search": "Поиск",
+    "filter": "Фильтр",
+    "sort": "Сортировка",
+    "next": "Следующий",
+    "previous": "Предыдущий",
+    "close": "Закрыть"
+  },
+  "nav": {
+    "home": "Главная",
+    "courses": "Курсы",
+    "categories": "Категории",
+    "instructors": "Преподаватели",
+    "about": "О нас",
+    "contact": "Контакты",
+    "signin": "Войти",
+    "signup": "Регистрация",
+    "dashboard": "Панель управления",
+    "myLearning": "Мои курсы",
+    "profile": "Профиль",
+    "settings": "Настройки",
+    "logout": "Выйти"
+  },
+  "auth": {
+    "signin": "Войти",
+    "signup": "Регистрация",
+    "signout": "Выйти",
+    "email": "Электронная почта",
+    "password": "Пароль",
+    "confirmPassword": "Подтвердите пароль",
+    "name": "Полное имя",
+    "forgotPassword": "Забыли пароль?",
+    "noAccount": "Нет аккаунта?",
+    "hasAccount": "Уже есть аккаунт?",
+    "continueWith": "Или продолжить с",
+    "registerAsInstructor": "Я также хочу стать преподавателем"
+  },
+  "home": {
+    "hero": {
+      "title": "Aesthetic Academy",
+      "subtitle": "Ваша онлайн-платформа для обучения, посвященная совершенству в эстетике",
+      "specialties": "Макияж • Волосы • Ногти • Наращивание ресниц • Уход за кожей",
+      "ctaExplore": "Обзор курсов",
+      "ctaInstructor": "Стать преподавателем"
+    },
+    "features": {
+      "certified": {
+        "title": "Сертифицированные курсы",
+        "description": "Учитесь у признанных профессионалов и получайте признанные в отрасли сертификаты."
+      },
+      "video": {
+        "title": "HD видео контент",
+        "description": "Видеоуроки высокой четкости с защитой от пиратства для премиум-опыта."
+      },
+      "accessible": {
+        "title": "Доступен везде",
+        "description": "Многоязычный с методами оплаты, адаптированными к вашей стране."
+      }
+    }
+  },
+  "courses": {
+    "allCourses": "Все курсы",
+    "myCourses": "Мои курсы",
+    "enrolled": "Записан",
+    "notEnrolled": "Не записан",
+    "free": "Бесплатно",
+    "price": "Цена",
+    "instructor": "Преподаватель",
+    "duration": "Длительность",
+    "level": "Уровень",
+    "category": "Категория",
+    "rating": "Рейтинг",
+    "students": "Студенты",
+    "lessons": "Уроки",
+    "modules": "Модули",
+    "enroll": "Записаться",
+    "startLearning": "Начать обучение",
+    "continueLearning": "Продолжить обучение",
+    "completed": "Завершено",
+    "inProgress": "В процессе",
+    "notStarted": "Не начато"
+  },
+  "categories": {
+    "MAKEUP": "Макияж",
+    "HAIR": "Волосы",
+    "NAILS": "Ногти",
+    "LASHES": "Наращивание ресниц",
+    "SKINCARE": "Уход за кожей",
+    "TATTOO": "Перманентный макияж",
+    "OTHER": "Другое"
+  },
+  "levels": {
+    "BEGINNER": "Начинающий",
+    "INTERMEDIATE": "Средний",
+    "ADVANCED": "Продвинутый",
+    "ALL_LEVELS": "Все уровни"
+  },
+  "dashboard": {
+    "welcome": "Добро пожаловать",
+    "student": "Личный кабинет студента",
+    "instructor": "Личный кабинет преподавателя",
+    "admin": "Администрирование",
+    "switchTo": "Переключиться на",
+    "stats": {
+      "enrolledCourses": "Записанные курсы",
+      "completedCourses": "Завершенные курсы",
+      "hoursLearned": "Часов обучения",
+      "certificates": "Сертификаты"
+    }
+  },
+  "instructor": {
+    "dashboard": "Панель преподавателя",
+    "createCourse": "Создать курс",
+    "myCourses": "Мои курсы",
+    "students": "Студенты",
+    "earnings": "Доходы",
+    "stats": {
+      "totalStudents": "Всего студентов",
+      "totalRevenue": "Общий доход",
+      "activeCourses": "Активные курсы",
+      "averageRating": "Средний рейтинг"
+    }
+  },
+  "admin": {
+    "dashboard": "Панель администратора",
+    "users": "Пользователи",
+    "courses": "Курсы",
+    "payments": "Платежи",
+    "validateCourses": "Проверить курсы",
+    "validatePayments": "Проверить платежи",
+    "stats": {
+      "totalUsers": "Всего пользователей",
+      "totalCourses": "Всего курсов",
+      "totalRevenue": "Общий доход",
+      "pendingValidation": "Ожидает проверки"
+    }
+  },
+  "payment": {
+    "checkout": "Оформить заказ",
+    "method": "Способ оплаты",
+    "card": "Кредитная карта",
+    "manual": "Банковский перевод",
+    "uploadProof": "Загрузить подтверждение оплаты",
+    "pending": "Ожидает проверки",
+    "completed": "Платеж подтвержден",
+    "failed": "Платеж не удался"
+  }
+}
