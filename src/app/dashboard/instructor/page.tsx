@@ -258,9 +258,9 @@ export default async function InstructorDashboardPage() {
             <h3 className="font-semibold mb-2">Étudiants</h3>
             <p className="text-sm text-pearl-600">Voir tous vos étudiants</p>
           </Link>
-          <Link href="/dashboard/instructor/earnings" className="card-elegant hover:border-primary-400 transition-all text-center">
-            <h3 className="font-semibold mb-2">Revenus</h3>
-            <p className="text-sm text-pearl-600">Suivre vos gains</p>
+          <Link href="/dashboard/instructor/payouts" className="card-elegant hover:border-primary-400 transition-all text-center">
+            <h3 className="font-semibold mb-2">Retraits</h3>
+            <p className="text-sm text-pearl-600">Gérer vos retraits</p>
           </Link>
           <Link href="/dashboard/instructor/reviews" className="card-elegant hover:border-primary-400 transition-all text-center">
             <h3 className="font-semibold mb-2">Avis</h3>

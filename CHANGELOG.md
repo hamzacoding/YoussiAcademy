@@ -1,5 +1,46 @@
 # Changelog - Aesthetic Academy LMS
 
+## [0.4.0] - 2025 - Payout System
+
+### ✨ Nouvelles Fonctionnalités
+
+#### 💰 Système de Retrait (Payout)
+- **Page formateur de demande de retrait** :
+  - Calcul automatique du solde disponible
+  - Historique complet des retraits
+  - Formulaire de demande avec validation
+  - Montant minimum : 50€
+  - Affichage des statistiques (revenu total, disponible, en attente, reçu)
+- **API de gestion des payouts** :
+  - `POST /api/payouts` : Création de demandes de retrait
+  - `GET /api/payouts` : Récupération des retraits (formateur/admin)
+  - `PATCH /api/payouts/[id]` : Mise à jour du statut (admin uniquement)
+  - Validation du solde disponible avant création
+  - Calcul automatique : revenu total - payouts complétés - payouts en attente
+- **Panneau admin de gestion** :
+  - File d'attente des retraits en attente
+  - Actions : Traiter, Compléter, Échouer
+  - Statistiques globales des retraits
+  - Tableau de tous les retraits avec filtres
+  - Affichage des coordonnées bancaires (RIB/IBAN)
+- **Workflow de retrait** :
+  - PENDING → PROCESSING → COMPLETED/FAILED
+  - Timestamp de traitement automatique
+  - Montant minimum configurable
+
+### 🛠️ Améliorations Techniques
+- Queries Prisma optimisées pour le calcul des soldes
+- Validation côté serveur des montants et soldes
+- Sécurisation des routes (instructeur/admin uniquement)
+- Gestion des statuts avec enum TypeScript
+
+### 🎨 Améliorations UI/UX
+- Cartes statistiques avec codes couleur
+- Badges de statut pour les retraits
+- Messages d'erreur explicites
+- Désactivation des formulaires pendant l'envoi
+- Tableaux responsifs avec hover effects
+
 ## [0.3.0] - 2025 - Instructor & Admin Management
 
 ### ✨ Nouvelles Fonctionnalités
@@ -201,9 +242,9 @@
 - [x] Page d'édition de cours (ajout modules/leçons) ✅
 - [x] Dashboard formateur avec analytics ✅
 - [x] Gestion des revenus (calcul automatique) ✅
+- [x] Demande de payout (retrait des gains) ✅
 - [ ] Upload de vidéos vers Mux
 - [ ] Messagerie avec étudiants
-- [ ] Demande de payout (retrait des gains)
 
 ### Phase 4 - Fonctionnalités Avancées
 - [ ] Système de quiz
@@ -228,9 +269,9 @@
 
 ## 📊 Statistiques du Projet
 
-**Total de commits** : 6
-**Fichiers créés** : 60+
-**Lignes de code** : ~7500+
+**Total de commits** : 7+
+**Fichiers créés** : 65+
+**Lignes de code** : ~8500+
 **Technologies utilisées** : 15+
 
 **Modules implémentés** :
@@ -244,6 +285,7 @@
 - ✅ Éditeur de cours (modules + leçons)
 - ✅ Validation admin des cours
 - ✅ Course Player avec suivi de progression
+- ✅ Système de retrait pour formateurs (Payout)
 
 ---
 
