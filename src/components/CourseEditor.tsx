@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { CourseCategory, CourseLevel, LessonType } from "@prisma/client";
+import MuxVideoUploader from "./MuxVideoUploader";
 
 interface Lesson {
   id: string;
@@ -306,15 +307,39 @@ export default function CourseEditor({ course: initialCourse }: { course: Course
 
                     {newLesson.type === "VIDEO" && (
                       <>
-                        <input
-                          type="url"
-                          placeholder="URL de la vidéo"
-                          value={newLesson.videoUrl}
-                          onChange={(e) =>
-                            setNewLesson({ ...newLesson, videoUrl: e.target.value })
-                          }
-                          className="input-elegant"
-                        />
+                        <div className="p-4 bg-champagne-50 rounded-lg border border-champagne-200">
+                          <p className="text-sm font-medium text-pearl-700 mb-2">
+                            Option 1 : Upload vers Mux (recommandé)
+                          </p>
+                          <MuxVideoUploader
+                            onUploadComplete={(assetId, playbackId, duration) => {
+                              setNewLesson({
+                                ...newLesson,
+                                videoUrl: playbackId,
+                                duration: duration || 0,
+                              });
+                            }}
+                            onError={(error) => alert(error)}
+                          />
+                        </div>
+
+                        <div className="text-center text-sm text-pearl-500">ou</div>
+
+                        <div>
+                          <p className="text-sm font-medium text-pearl-700 mb-2">
+                            Option 2 : URL externe
+                          </p>
+                          <input
+                            type="url"
+                            placeholder="URL de la vidéo (YouTube, Vimeo, etc.)"
+                            value={newLesson.videoUrl}
+                            onChange={(e) =>
+                              setNewLesson({ ...newLesson, videoUrl: e.target.value })
+                            }
+                            className="input-elegant"
+                          />
+                        </div>
+
                         <input
                           type="number"
                           placeholder="Durée (en secondes)"

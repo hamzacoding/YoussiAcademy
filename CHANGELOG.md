@@ -1,8 +1,35 @@
 # Changelog - Aesthetic Academy LMS
 
-## [0.4.0] - 2025 - Payout & Messaging Systems
+## [0.4.0] - 2025 - Payout, Messaging & Video Upload
 
 ### ✨ Nouvelles Fonctionnalités
+
+#### 🎬 Intégration Mux (Upload Vidéo)
+- **Upload vidéo direct vers Mux** :
+  - Composant d'upload intégré dans le Course Editor
+  - Support de fichiers vidéo jusqu'à 5GB
+  - Barre de progression en temps réel
+  - Traitement automatique après upload
+  - Récupération automatique du playback ID et de la durée
+- **API Mux** :
+  - `POST /api/mux/upload` : Création d'URL d'upload direct
+  - `GET /api/mux/upload/[id]` : Statut de l'upload
+  - `GET /api/mux/asset/[id]` : Détails de l'asset vidéo
+  - `DELETE /api/mux/asset/[id]` : Suppression d'asset
+- **Bibliothèque Mux** (`lib/mux.ts`) :
+  - Wrapper TypeScript pour l'API Mux
+  - Fonctions helper pour playback URLs et thumbnails
+  - Gestion des uploads directs
+  - Support du DRM et watermarking (à activer)
+- **Fonctionnalités** :
+  - Choix entre upload Mux ou URL externe
+  - Validation de format et taille de fichier
+  - Gestion d'erreurs complète
+  - Interface utilisateur intuitive
+- **Documentation** :
+  - Guide de configuration Mux (docs/MUX_SETUP.md)
+  - Variables d'environnement documentées (.env.example)
+  - Instructions de setup complètes
 
 #### 💬 Système de Messagerie
 - **Messagerie complète** :
@@ -266,7 +293,7 @@
 - [x] Gestion des revenus (calcul automatique) ✅
 - [x] Demande de payout (retrait des gains) ✅
 - [x] Messagerie avec étudiants ✅
-- [ ] Upload de vidéos vers Mux
+- [x] Upload de vidéos vers Mux ✅
 
 ### Phase 4 - Fonctionnalités Avancées
 - [ ] Système de quiz
@@ -291,10 +318,10 @@
 
 ## 📊 Statistiques du Projet
 
-**Total de commits** : 8+
-**Fichiers créés** : 70+
-**Lignes de code** : ~9500+
-**Technologies utilisées** : 15+
+**Total de commits** : 9+
+**Fichiers créés** : 75+
+**Lignes de code** : ~10000+
+**Technologies utilisées** : 16+
 
 **Modules implémentés** :
 - ✅ Authentification (Email, Google, Facebook)
@@ -309,6 +336,7 @@
 - ✅ Course Player avec suivi de progression
 - ✅ Système de retrait pour formateurs (Payout)
 - ✅ Système de messagerie (étudiants ↔ formateurs)
+- ✅ Upload vidéo vers Mux avec traitement automatique
 
 ---
 
