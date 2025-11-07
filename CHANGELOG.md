@@ -1,5 +1,41 @@
 # Changelog - Aesthetic Academy LMS
 
+## [0.5.0] - 2025 - Email Notifications
+
+### ✨ Nouvelles Fonctionnalités
+
+#### 📧 Système de Notifications Email
+- **Email automatiques** :
+  - Notifications de nouveaux messages reçus
+  - Notifications de changement de statut de payout (PROCESSING, COMPLETED, FAILED)
+  - Notifications de publication/révision de cours
+  - Confirmations d'inscription aux formations
+- **Templates HTML élégants** :
+  - Design responsive et professionnel
+  - Brand colors (champagne/gold)
+  - Boutons CTA pour actions rapides
+  - Prévisualisation de contenu
+- **Fonctionnalités** :
+  - Mode développement avec logs console
+  - Support SMTP configurable
+  - Gestion d'erreurs gracieuse (ne bloque pas les requêtes)
+  - Génération automatique de versions texte
+- **Intégrations** :
+  - Messages : notification au destinataire avec prévisualisation
+  - Payouts : notifications PROCESSING/COMPLETED/FAILED
+  - Cours : notifications PUBLISHED/PENDING_REVIEW
+  - Enrollment : confirmation d'inscription après paiement
+- **Configuration** :
+  - Variables d'environnement EMAIL_SERVER et EMAIL_FROM
+  - Compatible avec tous les fournisseurs SMTP
+  - Fallback avec logs en développement
+
+### 🛠️ Améliorations Techniques
+- Bibliothèque Nodemailer intégrée
+- Templates HTML avec inline CSS
+- Envoi asynchrone pour performance
+- Logging détaillé des erreurs
+
 ## [0.4.0] - 2025 - Payout, Messaging & Video Upload
 
 ### ✨ Nouvelles Fonctionnalités
@@ -318,10 +354,10 @@
 
 ## 📊 Statistiques du Projet
 
-**Total de commits** : 9+
-**Fichiers créés** : 75+
-**Lignes de code** : ~10000+
-**Technologies utilisées** : 16+
+**Total de commits** : 10+
+**Fichiers créés** : 76+
+**Lignes de code** : ~10500+
+**Technologies utilisées** : 17+
 
 **Modules implémentés** :
 - ✅ Authentification (Email, Google, Facebook)
@@ -337,6 +373,7 @@
 - ✅ Système de retrait pour formateurs (Payout)
 - ✅ Système de messagerie (étudiants ↔ formateurs)
 - ✅ Upload vidéo vers Mux avec traitement automatique
+- ✅ Notifications email automatiques (4 types)
 
 ---
 

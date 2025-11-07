@@ -3,6 +3,7 @@ import { getServerSession } from "next-auth";
 import { authOptions } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
 import { UserRole } from "@prisma/client";
+import { sendCourseStatusNotification } from "@/lib/email";
 
 // GET /api/courses/[id] - Get course details
 export async function GET(
@@ -174,11 +175,30 @@ export async function PATCH(
           select: {
             id: true,
             name: true,
+            email: true,
             image: true,
           },
         },
       },
     });
+
+    // Send email notification if status changed to PUBLISHED or PENDING_REVIEW
+    if (status && (status === "PUBLISHED" || status === "PENDING_REVIEW") && course.instructor.email) {
+      const appUrl = process.env.NEXT_PUBLIC_APP_URL || process.env.NEXTAUTH_URL || "http://localhost:3000";
+      const courseUrl = status === "PUBLISHED"
+        ? `${appUrl}/courses/${course.slug}`
+        : `${appUrl}/dashboard/instructor/courses/${course.id}/edit`;
+
+      sendCourseStatusNotification({
+        instructorEmail: course.instructor.email,
+        instructorName: course.instructor.name || course.instructor.email,
+        courseTitle: course.title,
+        status: status as "PUBLISHED" | "PENDING_REVIEW",
+        courseUrl,
+      }).catch(error => {
+        console.error("Failed to send course status email:", error);
+      });
+    }
 
     return NextResponse.json(course);
   } catch (error) {

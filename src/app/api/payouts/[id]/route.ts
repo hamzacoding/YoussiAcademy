@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getServerSession } from "next-auth";
 import { authOptions } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
+import { sendPayoutStatusNotification } from "@/lib/email";
 
 // PATCH /api/payouts/[id] - Update payout status (admin only)
 export async function PATCH(
@@ -48,7 +49,22 @@ export async function PATCH(
       },
     });
 
-    // TODO: Send email notification to instructor
+    // Send email notification to instructor
+    const appUrl = process.env.NEXT_PUBLIC_APP_URL || process.env.NEXTAUTH_URL || "http://localhost:3000";
+    const payoutUrl = `${appUrl}/dashboard/instructor/payouts`;
+
+    if (payout.instructor.email) {
+      sendPayoutStatusNotification({
+        instructorEmail: payout.instructor.email,
+        instructorName: payout.instructor.name || payout.instructor.email,
+        amount: Number(payout.amount),
+        currency: payout.currency,
+        status: status as "PROCESSING" | "COMPLETED" | "FAILED",
+        payoutUrl,
+      }).catch(error => {
+        console.error("Failed to send payout email notification:", error);
+      });
+    }
 
     return NextResponse.json(payout);
   } catch (error) {

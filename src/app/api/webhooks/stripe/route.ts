@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { headers } from "next/headers";
 import Stripe from "stripe";
 import { prisma } from "@/lib/prisma";
+import { sendEnrollmentConfirmation } from "@/lib/email";
 
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, {
   apiVersion: "2024-11-20.acacia",
@@ -97,6 +98,36 @@ async function handleCheckoutCompleted(session: Stripe.Checkout.Session) {
         },
       },
     });
+
+    // Send enrollment confirmation email
+    const user = await prisma.user.findUnique({
+      where: { id: userId },
+      select: { name: true, email: true },
+    });
+
+    const course = await prisma.course.findUnique({
+      where: { id: courseId },
+      include: {
+        instructor: {
+          select: { name: true },
+        },
+      },
+    });
+
+    if (user?.email && course) {
+      const appUrl = process.env.NEXT_PUBLIC_APP_URL || process.env.NEXTAUTH_URL || "http://localhost:3000";
+      const courseUrl = `${appUrl}/learn/${course.slug}`;
+
+      sendEnrollmentConfirmation({
+        studentEmail: user.email,
+        studentName: user.name || user.email,
+        courseTitle: course.title,
+        instructorName: course.instructor.name || "Formateur",
+        courseUrl,
+      }).catch(error => {
+        console.error("Failed to send enrollment confirmation email:", error);
+      });
+    }
 
     console.log("Enrollment created:", enrollment.id);
   } catch (error) {

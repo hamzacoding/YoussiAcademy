@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getServerSession } from "next-auth";
 import { authOptions } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
+import { sendNewMessageNotification } from "@/lib/email";
 
 // GET /api/messages - Get user's messages
 export async function GET(req: NextRequest) {
@@ -144,7 +145,23 @@ export async function POST(req: NextRequest) {
       },
     });
 
-    // TODO: Send email notification to recipient
+    // Send email notification to recipient
+    const appUrl = process.env.NEXT_PUBLIC_APP_URL || process.env.NEXTAUTH_URL || "http://localhost:3000";
+    const messageUrl = `${appUrl}/dashboard/messages`;
+
+    if (recipient.email) {
+      sendNewMessageNotification({
+        recipientEmail: recipient.email,
+        recipientName: recipient.name || recipient.email,
+        senderName: message.sender.name || message.sender.email || "Un utilisateur",
+        subject,
+        messagePreview: content.substring(0, 200) + (content.length > 200 ? "..." : ""),
+        messageUrl,
+      }).catch(error => {
+        console.error("Failed to send email notification:", error);
+        // Don't fail the request if email fails
+      });
+    }
 
     return NextResponse.json(message, { status: 201 });
   } catch (error) {
