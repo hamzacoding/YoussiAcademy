@@ -1,13 +1,13 @@
 #!/bin/bash
 
 # ================================
-# Aesthetic Academy - Quick Start Demo
+# YoussiAcademy - Quick Start Demo
 # ================================
 
 set -e
 
 echo "╔════════════════════════════════════════╗"
-echo "║   🎨 AESTHETIC ACADEMY - DEMO SETUP   ║"
+echo "║      🎨 YOUSSIACADEMY - DEMO SETUP    ║"
 echo "╚════════════════════════════════════════╝"
 echo ""
 

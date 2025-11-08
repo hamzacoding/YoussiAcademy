@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Aesthetic Academy",
+    "appName": "YoussiAcademy",
     "tagline": "Excellence en Esthétique",
     "loading": "Chargement...",
     "error": "Une erreur est survenue",
@@ -48,7 +48,7 @@
   },
   "home": {
     "hero": {
-      "title": "Aesthetic Academy",
+      "title": "YoussiAcademy",
       "subtitle": "Votre plateforme de formation en ligne dédiée à l'excellence en esthétique",
       "specialties": "Maquillage • Coiffure • Onglerie • Extensions de Cils • Soins du Visage",
       "ctaExplore": "Explorer les Formations",

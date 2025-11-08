@@ -5,7 +5,7 @@ export default function Home() {
       <div className="container mx-auto px-4 py-20">
         <div className="max-w-4xl mx-auto text-center animate-fade-in">
           <h1 className="text-6xl md:text-7xl font-serif font-bold text-pearl-900 mb-6">
-            Aesthetic Academy
+            YoussiAcademy
           </h1>
           <p className="text-xl md:text-2xl text-pearl-700 mb-8 font-light">
             Votre plateforme de formation en ligne dédiée à l'excellence en esthétique

@@ -6,7 +6,7 @@
 import nodemailer from "nodemailer";
 
 const EMAIL_SERVER = process.env.EMAIL_SERVER;
-const EMAIL_FROM = process.env.EMAIL_FROM || "noreply@aestheticacademy.com";
+const EMAIL_FROM = process.env.EMAIL_FROM || "noreply@youssiacademy.com";
 
 // Create reusable transporter
 let transporter: nodemailer.Transporter | null = null;
@@ -135,7 +135,7 @@ export async function sendNewMessageNotification({
 </head>
 <body>
   <div class="header">
-    <h1>💎 Aesthetic Academy</h1>
+    <h1>💎 YoussiAcademy</h1>
   </div>
   <div class="content">
     <h2>Bonjour ${recipientName},</h2>
@@ -148,10 +148,10 @@ export async function sendNewMessageNotification({
 
     <a href="${messageUrl}" class="button">Lire le message</a>
 
-    <p>Cordialement,<br>L'équipe Aesthetic Academy</p>
+    <p>Cordialement,<br>L'équipe YoussiAcademy</p>
   </div>
   <div class="footer">
-    <p>© 2025 Aesthetic Academy. Tous droits réservés.</p>
+    <p>© 2025 YoussiAcademy. Tous droits réservés.</p>
     <p>Vous recevez cet email car vous êtes inscrit sur notre plateforme.</p>
   </div>
 </body>
@@ -268,7 +268,7 @@ export async function sendPayoutStatusNotification({
 </head>
 <body>
   <div class="header">
-    <h1>💎 Aesthetic Academy</h1>
+    <h1>💎 YoussiAcademy</h1>
   </div>
   <div class="content">
     <h2>${statusInfo.title}</h2>
@@ -282,10 +282,10 @@ export async function sendPayoutStatusNotification({
 
     <a href="${payoutUrl}" class="button">Voir les détails</a>
 
-    <p>Cordialement,<br>L'équipe Aesthetic Academy</p>
+    <p>Cordialement,<br>L'équipe YoussiAcademy</p>
   </div>
   <div class="footer">
-    <p>© 2025 Aesthetic Academy. Tous droits réservés.</p>
+    <p>© 2025 YoussiAcademy. Tous droits réservés.</p>
   </div>
 </body>
 </html>
@@ -396,7 +396,7 @@ export async function sendCourseStatusNotification({
 </head>
 <body>
   <div class="header">
-    <h1>💎 Aesthetic Academy</h1>
+    <h1>💎 YoussiAcademy</h1>
   </div>
   <div class="content">
     <h2>${statusInfo.title}</h2>
@@ -411,10 +411,10 @@ export async function sendCourseStatusNotification({
 
     <a href="${courseUrl}" class="button">Voir la formation</a>
 
-    <p>Cordialement,<br>L'équipe Aesthetic Academy</p>
+    <p>Cordialement,<br>L'équipe YoussiAcademy</p>
   </div>
   <div class="footer">
-    <p>© 2025 Aesthetic Academy. Tous droits réservés.</p>
+    <p>© 2025 YoussiAcademy. Tous droits réservés.</p>
   </div>
 </body>
 </html>
@@ -501,7 +501,7 @@ export async function sendEnrollmentConfirmation({
 </head>
 <body>
   <div class="header">
-    <h1>💎 Aesthetic Academy</h1>
+    <h1>💎 YoussiAcademy</h1>
   </div>
   <div class="content">
     <h2>🎉 Inscription confirmée !</h2>
@@ -518,10 +518,10 @@ export async function sendEnrollmentConfirmation({
 
     <a href="${courseUrl}" class="button">Commencer la formation</a>
 
-    <p>Bon apprentissage !<br>L'équipe Aesthetic Academy</p>
+    <p>Bon apprentissage !<br>L'équipe YoussiAcademy</p>
   </div>
   <div class="footer">
-    <p>© 2025 Aesthetic Academy. Tous droits réservés.</p>
+    <p>© 2025 YoussiAcademy. Tous droits réservés.</p>
   </div>
 </body>
 </html>

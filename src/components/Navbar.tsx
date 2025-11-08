@@ -20,7 +20,7 @@ export default function Navbar() {
               <span className="text-xl font-serif font-bold text-primary-600">A</span>
             </div>
             <span className="text-xl font-serif font-bold text-pearl-900 hidden sm:inline">
-              Aesthetic Academy
+              YoussiAcademy
             </span>
           </Link>
 

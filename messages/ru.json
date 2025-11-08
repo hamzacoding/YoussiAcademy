@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Aesthetic Academy",
+    "appName": "YoussiAcademy",
     "tagline": "Совершенство в эстетике",
     "loading": "Загрузка...",
     "error": "Произошла ошибка",
@@ -48,7 +48,7 @@
   },
   "home": {
     "hero": {
-      "title": "Aesthetic Academy",
+      "title": "YoussiAcademy",
       "subtitle": "Ваша онлайн-платформа для обучения, посвященная совершенству в эстетике",
       "specialties": "Макияж • Волосы • Ногти • Наращивание ресниц • Уход за кожей",
       "ctaExplore": "Обзор курсов",

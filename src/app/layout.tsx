@@ -4,7 +4,7 @@ import Providers from "@/components/Providers";
 import Navbar from "@/components/Navbar";
 
 export const metadata: Metadata = {
-  title: "Aesthetic Academy - Plateforme de Formation en Esthétique",
+  title: "YoussiAcademy - Plateforme de Formation en Esthétique",
   description: "Plateforme LMS spécialisée dans l'esthétique : maquillage, coiffure, onglerie, cils et plus encore.",
 };
 

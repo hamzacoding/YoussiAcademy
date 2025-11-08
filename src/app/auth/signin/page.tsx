@@ -50,7 +50,7 @@ export default function SignInPage() {
               Connexion
             </h1>
             <p className="text-pearl-600">
-              Accédez à votre compte Aesthetic Academy
+              Accédez à votre compte YoussiAcademy
             </p>
           </div>
 

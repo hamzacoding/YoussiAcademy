@@ -9,7 +9,7 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Palette Aesthetic Academy - Élégante et Classe
+        // Palette YoussiAcademy - Élégante et Classe
         primary: {
           50: '#faf7f5',
           100: '#f5ede7',

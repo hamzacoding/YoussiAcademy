@@ -1,4 +1,4 @@
-# 🚀 Guide de Configuration - Aesthetic Academy
+# 🚀 Guide de Configuration - YoussiAcademy
 
 ## Prérequis
 
@@ -20,11 +20,11 @@ npm install
 
 ```bash
 # Créer une base de données
-createdb aesthetic_academy
+createdb youssi_academy
 
 # Ou avec psql
 psql -U postgres
-CREATE DATABASE aesthetic_academy;
+CREATE DATABASE youssi_academy;
 ```
 
 #### Option B: PostgreSQL Cloud (Recommandé pour Production)
@@ -48,7 +48,7 @@ cp .env.example .env
 
 ```env
 # Database
-DATABASE_URL="postgresql://username:password@localhost:5432/aesthetic_academy"
+DATABASE_URL="postgresql://username:password@localhost:5432/youssi_academy"
 
 # NextAuth
 NEXTAUTH_URL="http://localhost:3000"
@@ -119,7 +119,7 @@ Ou exécuter ce script SQL directement:
 INSERT INTO users (id, email, password, name, roles, "createdAt", "updatedAt")
 VALUES (
   'admin-001',
-  'admin@aestheticacademy.com',
+  'admin@youssiacademy.com',
   '$2a$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/LewY5TJTfqwqEAh3i',
   'Admin',
   ARRAY['ADMIN', 'INSTRUCTOR', 'STUDENT']::text[],
@@ -129,7 +129,7 @@ VALUES (
 ```
 
 Credentials:
-- Email: `admin@aestheticacademy.com`
+- Email: `admin@youssiacademy.com`
 - Password: `Admin123!`
 
 ### 7. Lancer le Serveur de Développement
@@ -207,10 +207,10 @@ npx prisma migrate deploy
 
 ```bash
 # PostgreSQL backup
-pg_dump aesthetic_academy > backup.sql
+pg_dump youssi_academy > backup.sql
 
 # Restore
-psql aesthetic_academy < backup.sql
+psql youssi_academy < backup.sql
 ```
 
 ## 🔒 Sécurité
@@ -234,7 +234,7 @@ psql aesthetic_academy < backup.sql
 sudo systemctl status postgresql
 
 # Vérifier la connexion
-psql -h localhost -U username -d aesthetic_academy
+psql -h localhost -U username -d youssi_academy
 ```
 
 ### Erreur: "Prisma Client not found"
@@ -264,4 +264,4 @@ Pour toute question, consultez:
 
 ---
 
-**Bonne chance avec Aesthetic Academy ! 🎨✨**
+**Bonne chance avec YoussiAcademy ! 🎨✨**

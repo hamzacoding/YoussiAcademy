@@ -84,7 +84,7 @@ export default function RegisterPage() {
               Créer un compte
             </h1>
             <p className="text-pearl-600">
-              Rejoignez Aesthetic Academy aujourd'hui
+              Rejoignez YoussiAcademy aujourd'hui
             </p>
           </div>
 

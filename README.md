@@ -1,4 +1,4 @@
-# 💎 Aesthetic Academy - Plateforme LMS Professionnelle
+# 💎 YoussiAcademy - Plateforme LMS Professionnelle
 
 > Plateforme de formation en ligne (LMS) spécialisée dans le domaine de l'esthétique : maquillage, coiffure, onglerie, extensions de cils, soins du visage, tatouage, et plus encore.
 
@@ -141,7 +141,7 @@ Ouvrir [http://localhost:3000](http://localhost:3000)
 
 ```bash
 # Base de données
-DATABASE_URL="postgresql://user:password@localhost:5432/aesthetic_academy"
+DATABASE_URL="postgresql://user:password@localhost:5432/youssi_academy"
 
 # NextAuth
 NEXTAUTH_URL="http://localhost:3000"
@@ -174,7 +174,7 @@ MUX_WEBHOOK_SECRET="your-mux-webhook-secret"
 
 ```bash
 EMAIL_SERVER="smtp://user:password@smtp.gmail.com:587"
-EMAIL_FROM="noreply@aestheticacademy.com"
+EMAIL_FROM="noreply@youssiacademy.com"
 ```
 
 **📖 Configuration complète** : Voir [.env.example](./.env.example)
@@ -397,7 +397,7 @@ Ce projet est en **développement actif**.
 ## 📄 Licence
 
 **Propriétaire** - Tous droits réservés
-© 2025 Aesthetic Academy
+© 2025 YoussiAcademy
 
 ---
 
@@ -410,7 +410,7 @@ Développé avec 💎 pour l'excellence en esthétique.
 ## 📞 Support
 
 Pour toute question ou support :
-- 📧 Email : support@aestheticacademy.com
+- 📧 Email : support@youssiacademy.com
 - 📚 Docs : [Documentation complète](./docs/)
 - 🐛 Issues : [GitHub Issues](../../issues)
 

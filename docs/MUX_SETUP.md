@@ -1,6 +1,6 @@
 # Configuration de Mux pour l'upload vidéo
 
-Mux est la plateforme vidéo utilisée par Aesthetic Academy pour l'hébergement, la diffusion et la protection des vidéos de formations.
+Mux est la plateforme vidéo utilisée par YoussiAcademy pour l'hébergement, la diffusion et la protection des vidéos de formations.
 
 ## Pourquoi Mux ?
 
@@ -22,7 +22,7 @@ Mux est la plateforme vidéo utilisée par Aesthetic Academy pour l'hébergement
 
 1. Dans le Dashboard Mux, allez dans **Settings** → **Access Tokens**
 2. Cliquez sur **Generate new token**
-3. Nom du token : `Aesthetic Academy Production`
+3. Nom du token : `YoussiAcademy Production`
 4. Permissions :
    - ✅ Mux Video (Read + Write)
    - ✅ Mux Data (Read)
@@ -123,4 +123,4 @@ const watermarkUrl = `https://image.mux.com/${playbackId}/thumbnail.jpg?text=${e
 ## Support
 
 - Documentation Mux : https://docs.mux.com
-- Support Aesthetic Academy : voir CONTRIBUTING.md
+- Support YoussiAcademy : voir CONTRIBUTING.md

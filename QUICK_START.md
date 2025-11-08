@@ -1,6 +1,6 @@
 # 🚀 Quick Start - Démo en 5 Minutes
 
-Guide ultra-rapide pour lancer une démo fonctionnelle d'Aesthetic Academy.
+Guide ultra-rapide pour lancer une démo fonctionnelle d'YoussiAcademy.
 
 ---
 
@@ -92,7 +92,7 @@ Attendre les messages :
 
 ```bash
 # Dans un nouveau terminal
-docker-compose exec db psql -U aesthetic_user -d aesthetic_academy
+docker-compose exec db psql -U aesthetic_user -d youssi_academy
 
 # Dans psql:
 UPDATE users SET roles = ARRAY['STUDENT', 'INSTRUCTOR', 'ADMIN']::user_role[] WHERE email = 'votre-email@test.com';
@@ -152,7 +152,7 @@ docker-compose logs -f app
 docker-compose restart app
 
 # Accéder à la base de données
-docker-compose exec db psql -U aesthetic_user -d aesthetic_academy
+docker-compose exec db psql -U aesthetic_user -d youssi_academy
 
 # Voir l'état des conteneurs
 docker-compose ps
@@ -217,7 +217,7 @@ docker-compose logs -f app | grep "EMAIL"
 Dans `.env.production` :
 ```bash
 EMAIL_SERVER=smtp://votre-email@gmail.com:votre-app-password@smtp.gmail.com:587
-EMAIL_FROM=noreply@aestheticacademy.com
+EMAIL_FROM=noreply@youssiacademy.com
 ```
 
 **Note** : Créer un [App Password](https://support.google.com/accounts/answer/185833) pour Gmail.
@@ -259,4 +259,4 @@ Options recommandées :
 
 ---
 
-**🎉 Profitez de votre démo Aesthetic Academy !**
+**🎉 Profitez de votre démo YoussiAcademy !**

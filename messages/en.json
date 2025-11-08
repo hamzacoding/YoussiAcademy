@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Aesthetic Academy",
+    "appName": "YoussiAcademy",
     "tagline": "Excellence in Aesthetics",
     "loading": "Loading...",
     "error": "An error occurred",
@@ -48,7 +48,7 @@
   },
   "home": {
     "hero": {
-      "title": "Aesthetic Academy",
+      "title": "YoussiAcademy",
       "subtitle": "Your online learning platform dedicated to excellence in aesthetics",
       "specialties": "Makeup • Hair • Nails • Lash Extensions • Skincare",
       "ctaExplore": "Explore Courses",

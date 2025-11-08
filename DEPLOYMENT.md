@@ -1,6 +1,6 @@
-# 🚀 Guide de Déploiement - Aesthetic Academy
+# 🚀 Guide de Déploiement - YoussiAcademy
 
-Ce guide vous aidera à déployer Aesthetic Academy en production avec Docker.
+Ce guide vous aidera à déployer YoussiAcademy en production avec Docker.
 
 ---
 
@@ -267,10 +267,10 @@ echo '{
 
 ```bash
 # Backup manuel
-docker exec aesthetic_academy_db pg_dump -U aesthetic_user aesthetic_academy > backup.sql
+docker exec youssi_academy_db pg_dump -U aesthetic_user youssi_academy > backup.sql
 
 # Restaurer
-cat backup.sql | docker exec -i aesthetic_academy_db psql -U aesthetic_user -d aesthetic_academy
+cat backup.sql | docker exec -i youssi_academy_db psql -U aesthetic_user -d youssi_academy
 ```
 
 ### Mise à Jour de l'Application
@@ -411,7 +411,7 @@ ufw enable
 ## 📞 Support
 
 Pour toute question sur le déploiement :
-- 📧 Email : support@aestheticacademy.com
+- 📧 Email : support@youssiacademy.com
 - 📚 Docs : [README.md](./README.md)
 - 🐛 Issues : GitHub Issues
 

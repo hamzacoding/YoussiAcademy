@@ -1,4 +1,4 @@
-# Changelog - Aesthetic Academy LMS
+# Changelog - YoussiAcademy LMS
 
 ## [0.5.0] - 2025 - Email Notifications
 
@@ -266,7 +266,7 @@
 - Badges pour catégories, niveaux, et prix
 - Indicateurs visuels de progression (barres, checkmarks)
 - Animations smooth (transitions CSS)
-- Design cohérent avec la palette Aesthetic Academy
+- Design cohérent avec la palette YoussiAcademy
 
 ## [0.1.0] - 2025 - Infrastructure MVP
 
