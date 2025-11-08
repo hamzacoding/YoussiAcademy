@@ -1,0 +1,75 @@
+version: '3.8'
+
+services:
+  # PostgreSQL Database
+  db:
+    image: postgres:15-alpine
+    container_name: aesthetic_academy_db
+    restart: always
+    environment:
+      POSTGRES_USER: aesthetic_user
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-changeme_in_production}
+      POSTGRES_DB: aesthetic_academy
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U aesthetic_user -d aesthetic_academy"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Next.js Application
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: aesthetic_academy_app
+    restart: always
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      # Database
+      DATABASE_URL: postgresql://aesthetic_user:${DB_PASSWORD:-changeme_in_production}@db:5432/aesthetic_academy
+
+      # NextAuth
+      NEXTAUTH_URL: ${NEXTAUTH_URL:-http://localhost:3000}
+      NEXTAUTH_SECRET: ${NEXTAUTH_SECRET}
+
+      # Stripe
+      STRIPE_PUBLIC_KEY: ${STRIPE_PUBLIC_KEY}
+      STRIPE_SECRET_KEY: ${STRIPE_SECRET_KEY}
+      STRIPE_WEBHOOK_SECRET: ${STRIPE_WEBHOOK_SECRET}
+
+      # OAuth (Optional)
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID}
+      GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET}
+      FACEBOOK_CLIENT_ID: ${FACEBOOK_CLIENT_ID}
+      FACEBOOK_CLIENT_SECRET: ${FACEBOOK_CLIENT_SECRET}
+
+      # Mux (Optional)
+      NEXT_PUBLIC_MUX_TOKEN_ID: ${NEXT_PUBLIC_MUX_TOKEN_ID}
+      NEXT_PUBLIC_MUX_TOKEN_SECRET: ${NEXT_PUBLIC_MUX_TOKEN_SECRET}
+      MUX_WEBHOOK_SECRET: ${MUX_WEBHOOK_SECRET}
+
+      # Email (Optional)
+      EMAIL_SERVER: ${EMAIL_SERVER}
+      EMAIL_FROM: ${EMAIL_FROM:-noreply@aestheticacademy.com}
+
+      # App Config
+      NEXT_PUBLIC_APP_URL: ${NEXT_PUBLIC_APP_URL:-http://localhost:3000}
+      NODE_ENV: production
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./prisma:/app/prisma
+
+volumes:
+  postgres_data:
+    driver: local
+
+networks:
+  default:
+    name: aesthetic_academy_network
